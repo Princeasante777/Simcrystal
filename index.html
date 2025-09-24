@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Estate Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="spinner"></div>
+  </div>
+
+
+  <!-- Navbar -->
+  <header>
+    <h1>SIMCRYSTALS</h1>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div>
+      <p class="hero-subheading hero-anim">SIMCRYSTALS REAL ESTATE</p>
+      <h2 class="hero-anim">Find Your Dream Home Today</h2>
+      <button class="hero-anim" onclick="document.querySelector('#properties').scrollIntoView({behavior: 'smooth'})">Browse Properties</button>
+    </div>
+  </section>
+
+  <!-- Properties -->
+  <section id="properties" class="properties">
+    <h3>Featured Properties</h3>
+    <div class="property-grid">
+
+      <!-- Property 1 -->
+      <div class="property">
+        <img src="img1.jpg" alt="Luxury Apartment in Accra">
+        <div class="property-content">
+          <h4>Luxury Apartment</h4>
+          <p>$250,000 · Accra</p>
+          <button>Check It Out</button>
+        </div>
+      </div>
+
+      <!-- Property 2 -->
+      <div class="property">
+        <img src="img2.jpg" alt="Modern Villa in Kumasi">
+        <div class="property-content">
+          <h4>Modern Villa</h4>
+          <p>$450,000 · Kumasi</p>
+          <button>Check It Out</button>
+        </div>
+      </div>
+
+      <!-- Property 3 -->
+      <div class="property">
+        <img src="img3.jpg" alt="Cozy Townhouse in Takoradi">
+        <div class="property-content">
+          <h4>Cozy Townhouse</h4>
+          <p>$180,000 · Takoradi</p>
+          <button>Check It Out</button>
+        </div>
+      </div>
+
+      <!-- Property 4 -->
+      <div class="property">
+        <img src="img4.jpg" alt="Beachfront Condo in Cape Coast">
+        <div class="property-content">
+          <h4>Beachfront Condo</h4>
+          <p>$320,000 · Cape Coast</p>
+          <button>Check It Out</button>
+        </div>
+      </div>
+
+      <!-- Property 5 -->
+      <div class="property">
+        <img src="img5.jpg" alt="Family Home in Tema">
+        <div class="property-content">
+          <h4>Family Home</h4>
+          <p>$200,000 · Tema</p>
+          <button>Check It Out</button>
+        </div>
+      </div>
+
+      <!-- Property 6 -->
+      <div class="property">
+        <img src="img6.jpg" alt="Elegant Mansion in Accra">
+        <div class="property-content">
+          <h4>Elegant Mansion</h4>
+          <p>$800,000 · Accra</p>
+          <button>Check It Out</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h3>About Us</h3>
+    <p>
+      At SIMCRYSTALS REAL ESTATE, we help you find properties that match your lifestyle and budget. 
+      With years of experience in the real estate industry, our mission is to make 
+      your home-buying journey smooth, transparent, and successful.
+    </p>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h3 class="testimonial-title">What Our Clients Say</h3>
+    <div class="testimonial-slider-container">
+      <div class="testimonial-slider">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Working with SIMCRYSTALS was a dream. They found us the perfect family home in Tema, and the process was incredibly smooth from start to finish. Highly recommended!"</p>
+          <span class="testimonial-author">- The Mensah Family</span>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">"As a first-time buyer, I was nervous, but the team guided me through every step. Their expertise in the Accra market is unmatched. I couldn't be happier with my new apartment."</p>
+          <span class="testimonial-author">- Ama Serwaa</span>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">"We sold our property in Kumasi for a great price, all thanks to their strategic marketing and negotiation skills. A truly professional and dedicated real estate agency."</p>
+          <span class="testimonial-author">- Mr. & Mrs. Osei</span>
+        </div>
+      </div>
+      <button class="slider-btn prev-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <button class="slider-btn next-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- Meet the Team Section -->
+  <section class="team" id="team">
+    <h3>Meet Our Agents</h3>
+    <div class="team-grid">
+      <!-- Agent 1 -->
+      <div class="agent-card">
+        <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDN8fHBlcnNvbnxlbnwwfHx8fDE2MjkxNzQzMjI&ixlib=rb-1.2.1&q=80&w=400" alt="Agent John Doe" class="agent-photo">
+        <h4 class="agent-name">John Doe</h4>
+        <p class="agent-title">Lead Agent</p>
+        <div class="agent-socials">
+          <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.617l-5.21-6.817-6.022 6.817h-3.308l7.748-8.786-8.318-10.714h6.785l4.61 6.133 5.434-6.133zm-1.161 17.52h1.833l-10.122-13.655h-1.912l10.201 13.655z"/></svg></a>
+        </div>
+      </div>
+      <!-- Agent 2 -->
+      <div class="agent-card">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDJ8fHBlcnNvbnxlbnwwfHx8fDE2MjkxNzQzMjI&ixlib=rb-1.2.1&q=80&w=400" alt="Agent Jane Smith" class="agent-photo">
+        <h4 class="agent-name">Jane Smith</h4>
+        <p class="agent-title">Sales Specialist</p>
+        <div class="agent-socials">
+          <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+          <a href="#" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/></svg></a>
+        </div>
+      </div>
+      <!-- Agent 3 -->
+      <div class="agent-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDEyfHxwZXJzb258ZW58MHx8fHwxNjI5MTc0MzIy&ixlib=rb-1.2.1&q=80&w=400" alt="Agent Sam Wilson" class="agent-photo">
+        <h4 class="agent-name">Sam Wilson</h4>
+        <p class="agent-title">Property Manager</p>
+        <div class="agent-socials">
+          <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h3>Contact Us</h3>
+    <div class="form-container">
+      <form id="contact-form">
+        <div class="form-group">
+          <input type="text" id="name" name="name" required>
+          <label for="name">Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" required>
+          <label for="email">Email</label>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="phone" name="phone" required>
+          <label for="phone">Phone</label>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" name="subject" required>
+          <label for="subject">Subject</label>
+        </div>
+        <div class="form-group full-width">
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <label for="message">Message</label>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+      <div id="success-message" class="success-message">
+        <div class="checkmark-wrapper">
+          <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52"><circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/><path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/></svg>
+        </div>
+        <p>Thank you! Your message has been sent.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.972924953931!2d-0.1995320245131038!3d5.573204333244138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9a7d58c56c33%3A0x8c71ddf776345b42!2sSIMCRYSTALS%20REAL%20ESTATE!5e0!3m2!1sen!2sgh!4v1716301331786!5m2!1sen!2sgh" 
+      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <!-- Social Media Section -->
+  <section class="social-media">
+    <h3>Follow Us</h3>
+    <div class="social-icons">
+      <a href="#" class="social-icon" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+      </a>
+      <a href="#" class="social-icon" aria-label="Twitter">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.617l-5.21-6.817-6.022 6.817h-3.308l7.748-8.786-8.318-10.714h6.785l4.61 6.133 5.434-6.133zm-1.161 17.52h1.833l-10.122-13.655h-1.912l10.201 13.655z"/></svg>
+      </a>
+      <a href="#" class="social-icon" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.584-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.584.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266.058 1.644.07 4.85.07zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.44-1.441-1.44z"/></svg>
+      </a>
+      <a href="#" class="social-icon" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 SIMCRYSTALS REAL ESTATE. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <a href="#home" class="back-to-top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+      <path d="M12 4l8 8h-6v8h-4v-8H4l8-8z"/>
+    </svg>
+  </a>
+
+  <!-- WhatsApp Chat Button -->
+  <a href="https://wa.me/233539573712" class="whatsapp-chat" target="_blank" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99 0-3.903-.52-5.586-1.456l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01s-.521.074-.792.372c-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <div class="lightbox-content">
+      <button class="lightbox-nav lightbox-prev">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <img src="" alt="Enlarged property view" id="lightbox-img">
+      <button class="lightbox-nav lightbox-next">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
